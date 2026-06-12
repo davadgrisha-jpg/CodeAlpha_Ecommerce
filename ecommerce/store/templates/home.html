@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Davad E-Commerce Store</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            padding: 15px;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        button {
+            background: green;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🛒 Davad E-Commerce Store</h1>
+
+{% for product in products %}
+<div class="card">
+    <h2>{{ product.name }}</h2>
+    <h3>₹{{ product.price }}</h3>
+    <p>{{ product.description }}</p>
+    <button>Add to Cart</button>
+</div>
+{% endfor %}
+
+</body>
+</html>
